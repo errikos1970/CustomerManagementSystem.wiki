@@ -1,1 +1,3 @@
 Welcome to the CustomerManagementSystem wiki!
+
+You can find the whole project history here...
