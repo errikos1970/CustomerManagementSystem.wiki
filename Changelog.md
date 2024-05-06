@@ -25,3 +25,9 @@ added email and phone in customers
 added new table for products and its functions<br>
 made some minor changes to fields size and GUI in general
 ***
+06/05/2024<br>
+version 0.0.8<br>
+fixed sales function and position
+
+***
+
