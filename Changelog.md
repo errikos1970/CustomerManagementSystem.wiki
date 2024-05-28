@@ -30,4 +30,8 @@ version 0.0.8<br>
 fixed sales function and position
 
 ***
-
+28/05/2024<br>
+version 2.0.0<br>
+some more additions made,like address...<br>
+decided to stick to main GUI,that's simple and functional!<br>
+***
