@@ -34,4 +34,12 @@ fixed sales function and position
 version 2.0.0<br>
 some more additions made,like address...<br>
 decided to stick to main GUI,that's simple and functional!<br>
+
 ***
+08/06/2024<br>
+version 2.0.7<br>
+mailer1.0.0<br>
+all stable,see code for more info<br>
+
+***
+
